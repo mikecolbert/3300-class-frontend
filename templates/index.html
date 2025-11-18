@@ -11,11 +11,7 @@
   </span>
 </h2>
 <p>&nbsp;</p>
-{% endif %} 
-
-
-
-{% if error %}
+{% endif %} {% if error %}
 <span class="contact100-form-title" id="output" style="color: #ff0000">
   &nbsp;{{ error }}
 </span>
@@ -122,15 +118,15 @@
   <label for="educationSelect">Highest Degree:</label>
   <select name="highest_deg" id="educationSelect" required>
     <option value="">-- please choose your education --</option>
-    <option value="0">Bachelor’s degree</option>
-    <option value="1">Doctoral degree</option>
-    <option value="2">I prefer not to answer</option>
-    <option value="3">Master’s degree</option>
-    <option value="4">No formal education past high school</option>
-    <option value="5">Professional doctorate</option>
     <option value="6">
       Some college/university study without earning a bachelor’s degree
     </option>
+    <option value="0">Bachelor’s degree</option>
+    <option value="3">Master’s degree</option>
+    <option value="1">Doctoral degree</option>
+    <option value="5">Professional doctorate</option>
+    <option value="4">No formal education past high school</option>
+    <option value="2">I prefer not to answer</option>
   </select>
 
   <p>&nbsp;</p>
